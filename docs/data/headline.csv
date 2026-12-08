@@ -1,0 +1,13 @@
+metric,value,unit,computed_from
+cn_from_my_2024_mt,70.157,Mt net weight,"China reporter 156, partner 458, HS 2709, imports, 2024: total row"
+my_to_cn_2024_mt,0.410,Mt net weight,"Malaysia reporter 458, partner 156, HS 2709, exports, 2024: total row"
+my_to_world_2024_mt,9.491,Mt net weight,"Malaysia reporter 458, partner 0, HS 2709, exports, 2024: total row"
+bilateral_ratio_2024,170.9,x,cn_from_my / my_to_cn
+world_ratio_2024,7.39,x,cn_from_my / my_to_world
+value_ratio_2024,215,x,"same cells, total_value_usd"
+hs2711_ratio_2024,1.00,x,"HS 2711, China imports / Malaysia exports, 2024"
+my_production_2024_mt,22.97,Mt,JODI INDPROD KTONS annual sum / 1000
+my_exports_jodi_2024_mt,10.43,Mt,JODI TOTEXPSB KTONS annual sum / 1000
+cn_from_my_over_production,3.05,x,cn_from_my / my_production
+china_share_coherent_2024,90.1,%,China / sum of coherent reporters' imports from Malaysia (method page)
+gap_bpd_at_7_33,1401,thousand b/d,(cn_from_my - my_to_cn) x 7.33 bbl/t / 365; 7.33 is an assumption

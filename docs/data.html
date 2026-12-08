@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data | China-Malaysia crude mirror</title>
+<meta name="description" content="What this repository publishes, what it holds back while permission is pending, and how to recompute every number from the original sources.">
+<link rel="canonical" href="https://pon00050.github.io/cn-my-crude-mirror/data.html"><meta property="og:title" content="Data">
+<meta property="og:description" content="What this repository publishes, what it holds back while permission is pending, and how to recompute every number from the original sources."><meta property="og:type" content="article"><meta property="og:url" content="https://pon00050.github.io/cn-my-crude-mirror/data.html">
+<link rel="stylesheet" href="style.css"></head>
+<body><header><a class="name" href="index.html">China-Malaysia crude mirror</a><nav><a href="index.html">Findings</a><a href="method.html">Method</a><a href="caveats.html">Limits</a><a href="data.html" class=here>Data</a><a href="sources.html">Sources</a><a href="corrections.html">Corrections</a><a href="disclosure.html">Disclosure</a></nav></header>
+<main><h1 id="data">Data</h1>
+<h2 id="what-is-published">What is published</h2>
+<div class="tw"><table><thead><tr><th>file</th><th>what it holds</th></tr></thead><tbody><tr><td><a href="data/headline.csv">headline.csv</a></td><td>every headline number on this site and how it is computed</td></tr><tr><td><a href="data/comtrade_queries.csv">comtrade_queries.csv</a></td><td>every UN Comtrade query used: the exact address, the countries, commodity, flow and year, the download batch, and the SHA-256 fingerprint of the response as retrieved on 27 August 2026</td></tr><tr><td><a href="data/jodi_source.csv">jodi_source.csv</a></td><td>the JODI-Oil file used, its address, its fingerprint as retrieved, and which rows and units were read</td></tr></tbody></table></div>
+<h2 id="what-is-held-back-and-why">What is held back, and why</h2>
+<p>The downloaded UN Comtrade responses and the JODI-Oil file, and the tables of values extracted from them, are not published here. Both sources' terms reserve redistribution, and permission was requested from each on 8 December</p>
+<ol><li>If it is granted, the files will be added and this page will say so.</li></ol>
+<h2 id="recompute-every-number">Recompute every number</h2>
+<pre><code>python code/verify_public.py --fetch</code></pre>
+<p>This downloads each query and the JODI file from the original sources onto your own computer (into <code>source_cache/</code>, about 12 MB) and recomputes every figure on this site. It needs only Python's standard library. Run it without <code>--fetch</code> for a quick offline check of the file fingerprints and the arithmetic.</p>
+<p>Both sources revise past data, and the Comtrade API can return the same rows in a different order. A fresh download may therefore not match the 27 August 2026 fingerprints exactly. The script compares the totals, not the bytes, and reports how many downloads are byte-identical.</p>
+<h2 id="columns-in-comtrade-queries-csv">Columns in comtrade_queries.csv</h2>
+<div class="tw"><table><thead><tr><th>column</th><th>meaning</th></tr></thead><tbody><tr><td><code>reporter_code</code>, <code>partner_code</code></td><td>UN country codes (0 = World)</td></tr><tr><td><code>hs</code>, <code>flow</code>, <code>year</code></td><td>commodity code, M = the reporter's imports or X = its exports, calendar year</td></tr><tr><td><code>retrieval_batch</code></td><td>which download the row comes from; some queries were downloaded twice to compare</td></tr><tr><td><code>query_url</code></td><td>the exact address that was downloaded</td></tr><tr><td><code>raw_sha256</code></td><td>fingerprint of the response exactly as received on 27 August 2026</td></tr></tbody></table></div>
+<p class="meta">Last checked 2026-12-08.</p></main>
+<footer>Jisoo Yi, independent researcher. Text and data CC BY 4.0, code MIT.
+Source and history: <a href="https://github.com/pon00050/cn-my-crude-mirror">github.com/pon00050/cn-my-crude-mirror</a>.
+Fingerprints of every file: <a href="SHA256SUMS.txt">SHA256SUMS.txt</a>.</footer></body></html>

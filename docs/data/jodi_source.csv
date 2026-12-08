@@ -1,0 +1,2 @@
+file_url,retrieved,sha256_as_retrieved,rows_used,units_used
+https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2024.csv,2026-08-27,99ffe47ceee11220b16a98c2a66987881b760f1d88f1fe9caa8e62bb9282b6ff,"REF_AREA=MY, ENERGY_PRODUCT=CRUDEOIL, FLOW_BREAKDOWN in INDPROD/TOTEXPSB, 12 months",KTONS (and KBBL for the density check); never summed across UNIT_MEASURE
