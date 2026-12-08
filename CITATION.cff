@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: dataset
-title: "China-Malaysia crude mirror, 2019-2024: a customs-declaration gap and its controls"
+title: "China-Malaysia crude oil trade gap, 2019-2024: what each country's customs declared (UN Comtrade mirror statistics)"
 abstract: "China declared 70.16 million tonnes of crude oil imports from Malaysia in 2024; Malaysia declared 0.41 million tonnes of exports to China. A reproducible check of that 171-fold gap in UN Comtrade data, with the controls that make it interpretable and what it does not show."
 authors:
   - given-names: Jisoo
